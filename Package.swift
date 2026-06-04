@@ -5,7 +5,7 @@ import PackageDescription
 
 
 extension String {
-    static let iso639: Self = "ISO 639"
+    static let iso639: Self = "ISO_639"
 }
 
 extension String { var tests: Self { self + " Tests" } }
@@ -26,7 +26,7 @@ let package = Package(
         .watchOS(.v26)
     ],
     products: [
-        .library(name: "ISO 639", targets: ["ISO 639"])
+        .library(name: "ISO_639", targets: ["ISO_639"])
     ],
     dependencies: [
         .package(url: "https://github.com/swift-primitives/swift-standard-library-extensions.git", branch: "main"),
@@ -34,7 +34,7 @@ let package = Package(
     ],
     targets: [
         .target(
-            name: "ISO 639",
+            name: "ISO_639",
             dependencies: [
                 .standards,
                 .incits_4_1986
@@ -44,9 +44,9 @@ let package = Package(
     ]
         ),
         .testTarget(
-            name: "ISO 639 Tests",
+            name: "ISO_639 Tests",
             dependencies: [
-                "ISO 639",
+                "ISO_639",
             ]
         ),
     ],

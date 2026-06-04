@@ -35,7 +35,7 @@ Then add it to your target:
 .target(
     name: "YourTarget",
     dependencies: [
-        .product(name: "ISO 639", package: "swift-iso-639")
+        .product(name: "ISO_639", package: "swift-iso-639")
     ]
 )
 ```
